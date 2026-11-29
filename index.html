@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="SwAdi helps businesses design, build and improve software that solves real problems.">
+  <title>SwAdi — Software, made useful.</title>
+  <style>
+    :root{--ink:#101827;--muted:#667085;--paper:#f7f8fa;--white:#fff;--line:#e7eaf0;--blue:#6d8cff;--blue-dark:#4567e8;--mint:#b9f3dc;--radius:22px;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.hero{background:var(--ink);color:white;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:650px;height:650px;border-radius:50%;right:-180px;top:-290px;background:radial-gradient(circle,#344c91 0,rgba(52,76,145,.25) 38%,transparent 70%)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}.brand{display:flex;align-items:center;gap:11px;font-size:1.22rem;font-weight:800;letter-spacing:-.04em}.mark{width:34px;height:34px;border-radius:11px;background:var(--blue);display:grid;place-items:center;color:white;font-weight:900;font-size:19px;box-shadow:0 6px 18px #6d8cff55}
+    .navlinks{display:flex;align-items:center;gap:30px;color:#d5dbea;font-size:.92rem}.navlinks a:hover{color:white}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:12px 19px;font-weight:700;font-size:.92rem;transition:.2s ease}.nav-cta{background:white;color:var(--ink)}.nav-cta:hover,.btn:hover{transform:translateY(-2px)}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+    .hero-inner{position:relative;z-index:1;padding:95px 0 112px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.13em;font-size:.72rem;font-weight:800;color:var(--mint)}.dot{width:7px;height:7px;background:var(--mint);border-radius:50%;box-shadow:0 0 0 5px #b9f3dc20}
+    h1{font-size:clamp(3.2rem,6.2vw,5.8rem);line-height:.99;letter-spacing:-.075em;margin:24px 0 25px;max-width:700px}h1 span{color:var(--mint)}.hero-copy{font-size:1.12rem;color:#c1cada;max-width:550px;line-height:1.75}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.btn-primary{background:var(--blue);color:white}.btn-primary:hover{background:#829bff}.btn-ghost{border:1px solid #ffffff38;color:white}.btn-ghost:hover{background:#ffffff12}.hero-note{margin-top:45px;color:#9ba8bc;font-size:.82rem}.hero-note strong{color:white}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orbit{width:min(100%,390px);aspect-ratio:1;border:1px solid #ffffff20;border-radius:50%;display:grid;place-items:center;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%}.orbit:before{inset:13%}.orbit:after{inset:27%}.core{width:145px;height:145px;border-radius:38px;background:linear-gradient(145deg,#8ca4ff,#526fe9);display:grid;place-items:center;color:white;font-size:3.5rem;font-weight:900;letter-spacing:-.1em;box-shadow:0 25px 65px #526fe966;transform:rotate(-8deg)}.node{position:absolute;padding:12px 15px;border:1px solid #ffffff24;background:#1b2940dd;backdrop-filter:blur(12px);border-radius:13px;color:#e8edfa;font-size:.82rem;font-weight:650;box-shadow:0 12px 35px #0003}.node b{color:var(--mint);margin-right:7px}.n1{top:13%;left:0}.n2{top:27%;right:-3%}.n3{bottom:17%;right:1%}.n4{bottom:9%;left:1%}
+    section{padding:100px 0}.section-head{max-width:670px;margin-bottom:48px}.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:var(--blue-dark)}h2{font-size:clamp(2.2rem,4vw,3.55rem);letter-spacing:-.065em;line-height:1.08;margin:13px 0 16px}.lead{font-size:1.05rem;color:var(--muted);max-width:620px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:29px;min-height:245px;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 18px 45px #15213a0d}.service-icon{width:46px;height:46px;border-radius:14px;background:#edf0ff;color:var(--blue-dark);display:grid;place-items:center;font-size:21px;margin-bottom:27px}.service h3{font-size:1.12rem;margin:0 0 9px;letter-spacing:-.025em}.service p{margin:0;color:var(--muted);font-size:.93rem}
+    .band{background:#eef1f7}.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:center}.statement{background:var(--ink);color:white;border-radius:26px;padding:40px;position:relative;overflow:hidden}.statement:after{content:"S";position:absolute;right:-6px;bottom:-100px;font-size:19rem;font-weight:900;line-height:1;color:#ffffff08}.statement p{position:relative;z-index:1;font-size:1.6rem;line-height:1.35;letter-spacing:-.04em;margin:0}.statement span{color:var(--mint)}.principles{display:grid;gap:25px}.principle{display:grid;grid-template-columns:38px 1fr;gap:15px}.num{width:34px;height:34px;border-radius:50%;background:white;display:grid;place-items:center;color:var(--blue-dark);font-size:.8rem;font-weight:800}.principle h3{margin:0 0 5px;font-size:1rem}.principle p{margin:0;color:var(--muted);font-size:.92rem}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:steps}.step{padding:24px 20px;border-top:2px solid #d9deeb;position:relative}.step:before{counter-increment:steps;content:"0" counter(steps);display:block;color:var(--blue-dark);font-weight:850;font-size:.8rem;margin-bottom:24px}.step h3{font-size:1rem;margin:0 0 8px}.step p{color:var(--muted);font-size:.9rem;margin:0}
+    .contact{background:var(--ink);color:white;padding:82px 0}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact h2{max-width:650px;margin-bottom:12px}.contact p{color:#b9c4d5;margin:0}.contact .btn{white-space:nowrap;background:var(--mint);color:var(--ink)}
+    footer{background:#0b1220;color:#9ba8bc;padding:25px 0;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:white;font-weight:800}.email-link{color:inherit;text-decoration:underline;text-underline-offset:4px}
+    @media(max-width:850px){.hero-inner{grid-template-columns:1fr;padding:75px 0 80px}.visual{min-height:330px}.orbit{width:310px}.split{grid-template-columns:1fr;gap:40px}.services{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr);row-gap:28px}}
+    @media(max-width:600px){.wrap{width:min(100% - 36px,var(--max))}.nav{height:70px}.navlinks{display:none;position:absolute;top:70px;left:-18px;right:-18px;background:#101827;padding:20px 24px 26px;z-index:5;flex-direction:column;align-items:stretch;gap:18px}.navlinks.open{display:flex}.nav-cta{text-align:center}.menu{display:block}.hero-inner{padding:64px 0 65px;gap:24px}h1{font-size:clamp(3rem,15vw,4.4rem)}.hero-copy{font-size:1rem}.visual{min-height:280px}.orbit{width:265px}.core{width:105px;height:105px;font-size:2.7rem;border-radius:29px}.node{font-size:.7rem;padding:9px 11px}.n1{left:-3%}.n2{right:-4%}section{padding:72px 0}.services{grid-template-columns:1fr}.service{min-height:0}.section-head{margin-bottom:32px}.statement{padding:30px}.statement p{font-size:1.35rem}.process{grid-template-columns:1fr 1fr;gap:10px}.step{padding:18px 12px}.contact{padding:65px 0}.contact-inner{align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header class="hero" id="top"><div class="wrap">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="SwAdi home"><span class="mark">S</span>SwAdi</a>
+    <button class="menu" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="navlinks" id="navLinks"><a href="#services">What we do</a><a href="#approach">Our approach</a><a href="#process">How we work</a><a class="nav-cta" href="mailto:admin@swadi.com.au?subject=Enquiry%20for%20SwAdi">Contact us ↗</a></div>
+  </nav>
+  <div class="hero-inner"><div>
+    <div class="eyebrow"><span class="dot"></span> Software consulting &amp; engineering</div>
+    <h1>Good ideas.<br><span>Well built.</span></h1>
+    <p class="hero-copy">SwAdi helps businesses turn complex challenges into clear, dependable software. From shaping the right solution to building and improving it, we make technology work for people.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="mailto:admin@swadi.com.au?subject=Enquiry%20for%20SwAdi">Start a conversation ↗</a><a class="btn btn-ghost" href="#services">Explore services</a></div>
+    <div class="hero-note"><strong>Practical thinking. Thoughtful engineering.</strong><br>Technology that moves your business forward.</div>
+  </div><div class="visual" aria-hidden="true"><div class="orbit"><div class="core">S.</div><div class="node n1"><b>01</b> Strategy</div><div class="node n2"><b>02</b> Engineering</div><div class="node n3"><b>03</b> Delivery</div><div class="node n4"><b>04</b> Partnership</div></div></div></div>
+</div></header>
+<main>
+<section id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>From the first question<br>to the finished product.</h2><p class="lead">Whether you need an experienced technical partner, help navigating a project, or software that fits the way your business works, SwAdi can help.</p></div>
+<div class="services">
+<article class="service"><div class="service-icon">⌘</div><h3>Software development</h3><p>Custom applications and integrations designed around your workflows, customers and goals.</p></article>
+<article class="service"><div class="service-icon">◈</div><h3>Technical consulting</h3><p>Clear, independent guidance on architecture, technology choices and solving difficult problems.</p></article>
+<article class="service"><div class="service-icon">↗</div><h3>Modernisation &amp; integration</h3><p>Improve existing systems, connect disconnected tools and make your technology easier to evolve.</p></article>
+<article class="service"><div class="service-icon">◎</div><h3>Cloud &amp; platforms</h3><p>Build reliable foundations with thoughtful cloud design, deployment and operational practices.</p></article>
+<article class="service"><div class="service-icon">▤</div><h3>Technical leadership</h3><p>Practical direction for teams and projects, from early discovery through to delivery.</p></article>
+<article class="service"><div class="service-icon">✳</div><h3>Ongoing partnership</h3><p>A steady technical partner to help maintain, refine and improve your software.</p></article>
+</div></div></section>
+<section class="band" id="approach"><div class="wrap split"><div class="statement"><p>Technology should make things <span>simpler, smarter and more useful.</span> That's the standard we bring to every project.</p></div><div><div class="kicker">Our approach</div><h2>Thoughtful by design.<br>Practical by nature.</h2><div class="principles">
+<div class="principle"><div class="num">01</div><div><h3>Understand the problem</h3><p>We start by listening, asking the right questions and getting clear on what success looks like.</p></div></div>
+<div class="principle"><div class="num">02</div><div><h3>Choose what fits</h3><p>The best solution is the one that meets your needs—not the one with the most technology.</p></div></div>
+<div class="principle"><div class="num">03</div><div><h3>Deliver with care</h3><p>We value maintainable software, open communication and outcomes you can build on.</p></div></div>
+</div></div></div></section>
+<section id="process"><div class="wrap"><div class="section-head"><div class="kicker">How we work</div><h2>A clear path from idea<br>to impact.</h2><p class="lead">A collaborative, straightforward process that keeps the focus on solving the right problem.</p></div><div class="process">
+<div class="step"><h3>Discover</h3><p>Understand your goals, users, constraints and opportunities.</p></div><div class="step"><h3>Shape</h3><p>Agree on a sensible approach, scope and delivery plan.</p></div><div class="step"><h3>Build</h3><p>Design, develop and refine with regular feedback.</p></div><div class="step"><h3>Improve</h3><p>Support what we've built and keep making it better.</p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow"><span class="dot"></span> Have a project in mind?</div><h2>Let's make something<br>that works for you.</h2><p>Tell us what you're working on. We'd love to hear from you.</p></div><a class="btn" href="mailto:admin@swadi.com.au?subject=Enquiry%20for%20SwAdi">Email SwAdi ↗</a></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><span class="footer-brand">SwAdi</span> &nbsp;© <span id="year"></span> SwAdi. All rights reserved.</div><a class="email-link" href="mailto:admin@swadi.com.au">admin@swadi.com.au</a></div></footer>
+<script>
+  const menuButton=document.getElementById('menuButton');
+  const navLinks=document.getElementById('navLinks');
+  menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
